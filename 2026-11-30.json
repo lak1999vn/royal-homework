@@ -1,0 +1,22 @@
+{
+  "id": "2026-11-30",
+  "date": "2026-11-30",
+  "question": "Hãy kéo những vật thể bên dưới vào dấu chấm hỏi để hoàn thành câu đố.",
+  "sequence": [
+    "bow",
+    "star",
+    "bow",
+    "star",
+    "bow",
+    "?",
+    "?"
+  ],
+  "choices": [
+    "bow",
+    "star"
+  ],
+  "answer": [
+    "star",
+    "bow"
+  ]
+}
